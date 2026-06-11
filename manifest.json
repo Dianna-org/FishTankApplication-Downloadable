@@ -1,0 +1,23 @@
+{
+  "name": "Smart Fish Tank",
+  "short_name": "Fish Tank",
+  "description": "Mobile control app for the Smart Fish Tank system.",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#090020",
+  "theme_color": "#0b032d",
+  "orientation": "portrait",
+  "icons": [
+    {
+      "src": "icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}

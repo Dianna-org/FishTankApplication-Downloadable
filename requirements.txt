@@ -1,0 +1,6 @@
+bless
+flask
+flask-cors
+gpiozero
+lgpio
+requests
